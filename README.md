@@ -2,7 +2,7 @@
 
 Generates VectorCam device IDs (VCIDs) in batches and exports them for label printing.
 
-**Open the tool: https://vectorcamhardware.github.io/VCID/**
+**Open the tool: https://vectorcam-hardware.github.io/VCID/**
 
 This repository holds only the published page. The page sends each batch to the VCID log, a Google Sheet behind a Google Apps Script web app, which refuses any VCID that was already issued.
 
